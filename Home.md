@@ -30,9 +30,10 @@ Connect the Arduino and the others parts as showed below. Be sure that you do no
 **Note:** You don't need the connection to TX of the bluetooth module, because currently nothing will be send back to the android device. Just remove the connection from pin 3 (Arduino) to TX (bluetooth module) and the voltage divider. It may be possible that a bidirectional communication will be used in future releases.
 
 ## Installing the software
-You're almost done. Now we need to install the software and select the target device.
+You're almost done. Now you need to install the software and select the target device.
+
 1. Upload the Arduino Sketch ()
-2. Install the Android app on your phone ()
+2. Install the Android app on your phone (https://play.google.com/store/apps/details?id=com.fennel.ledcontrol)
 3. Start a new bluetooth device discovery _(Android -> Settings -> Bluetooth -> Add)_
 4. Start the LED Control app and select your receiver _(LED Control -> Connection Settings -> your device)_
 
