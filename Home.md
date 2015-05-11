@@ -1,4 +1,5 @@
 # Welcome to LED Control Wiki
+// LED Control logo
 ## About this project
 This project was developed after I had to find out that controlling my RGB ambient light with the normal infrared remote control was complicated and not reliable. Within approximately 5 months I was able to control my LEDs with a Bluetooth-enabled Android Device running a self programmed app. On the hardware side an Arduino is receiving the commands and controlling three PWM signals.
 
@@ -18,7 +19,7 @@ optional
 * 1x 4,7 kOhm resistor
 * 1x 10 kOhm resistor
 
-## Building the Hardware
+## Assembly
 Connect the Arduino and the others parts as showed below. Be sure that you do not change the RX pin with the TX pin of the bluetooth module. In General: RX of the bluetooth module has to be connected to TX of Arduino and vice versa.
 
 // Fritzing image
@@ -32,9 +33,11 @@ Connect the Arduino and the others parts as showed below. Be sure that you do no
 ## Installing the software
 You're almost done. Now you need to install the software and select the target device.
 
-1. Upload the Arduino Sketch ()
+1. Upload the Arduino Sketch (https://github.com/fennel-labs/LED-control/blob/master/LEDControlArduino.ino)
 2. Install the Android app on your phone (https://play.google.com/store/apps/details?id=com.fennel.ledcontrol)
 3. Start a new bluetooth device discovery _(Android -> Settings -> Bluetooth -> Add)_
 4. Start the LED Control app and select your receiver _(LED Control -> Connection Settings -> your device)_
 
-Congratulations!
+// screenshot LED Control
+
+## Troubleshooting
