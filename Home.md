@@ -21,6 +21,8 @@ optional
 ## Building the Hardware
 Connect the arduino and the others parts as showed below. Be sure that you do not change the RX pin with the TX pin of the bluetooth module. In General: RX of the bluetooth module has to be connected to TX of arduino and vice versa.
 
+**Caution:** The HC-06 bluetooth module I bought works with 3,3V. You can power it with 5V because there is a built-in voltage regulator, but **RX and TX are not 5V tolerant**. To avoid permanent damage the arduino voltage is reduced to 3,3V by a voltage divider (therefore the 4k7 and 10k resistors). On the other hand a special step-up circuit is not necessary because the arduino recognizes 3,3V as HIGH-Level 
+
 **Note:** For permanent installations you should solder circuit on a Arduino Proto Shield (bought or home made). I personally soldered everything on a stripboard and put the whole thing in a small case. 
 
-**Caution:** The HC-06 bluetooth module I bought works with 3,3V. You can power it with with 5V because there is a built-in voltage regulator, but **RX and TX are not 5V tolerant**. 
+**Note:** You don't need the connection to TX of the bluetooth module, because nothing will be send back to the android device. Just remove the connection from pin 3 (arduino) to TX (bluetooth module) and the voltage divider. It may be possible that a bidirectional communication will be used in future releases.
