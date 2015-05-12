@@ -1,5 +1,5 @@
 # Welcome to LED Control Wiki
-<img src="https://raw.githubusercontent.com/fennel-labs/LED-control/master/wiki/banner.png"  style="width: 200px;" alt="Banner"/>
+![Banner](https://raw.githubusercontent.com/fennel-labs/LED-control/master/wiki/banner.png)
 
 ## About this project
 This project was developed after I had to find out that controlling my RGB ambient light with the normal infrared remote control was complicated and not reliable. Within approximately 5 months I was able to control my LEDs with a Bluetooth-enabled Android Device running a self programmed app. On the hardware side an Arduino is receiving the commands and controlling three PWM signals.
@@ -24,7 +24,7 @@ optional
 ## Assembly
 Connect the Arduino and the others parts as showed below. Be sure that you do not change the RX pin with the TX pin of the bluetooth module. In General: RX of the bluetooth module has to be connected to TX of Arduino and vice versa.
 
-// Fritzing image
+![Wiring](https://raw.githubusercontent.com/fennel-labs/LED-control/master/wiki/Wiring.png)
 
 **Caution:** The HC-06 bluetooth module I bought works with 3,3V. You can power it with 5V because there is a built-in voltage regulator, but **RX and TX are not 5V tolerant**. To avoid permanent damage the Arduino output-voltage is reduced to 3,3V by a voltage divider (therefore the 4k7 and 10k resistors). On the other hand a special step-up circuit is not necessary because the Arduino recognizes 3,3V as HIGH-Level 
 
@@ -40,6 +40,13 @@ You're almost done. Now you need to install the software and select the target d
 3. Start a new bluetooth device discovery _(Android -> Settings -> Bluetooth -> Add)_
 4. Start the LED Control app and select your receiver _(LED Control -> Connection Settings -> your device)_
 
-
+![LED Control Android App](https://raw.githubusercontent.com/fennel-labs/LED-control/master/wiki/android-app.png)
 
 ## Troubleshooting
+There are serveral reasons why your circuit may not work as intended. Here are some possibilities:
+
+ * Check if the LED voltage is high enough and your stripes have the right polarity by connecting them directly to your power source.
+ * Are RX and TX connected in the right way? Read also the notes above.
+ * By default, the Arduino sends some debug data to the PC via the hardware serial. If the Software in Arduino behaves abnormal check the console log.
+ * In case you are not sure whether your bluetooth module works properly or not, connect it directly to your Arduino (still keeping the voltage levels in mind, see note above). Therefore you have to remove the 328P chip temporary from your Uno.
+ * To check the output stage, you can try pulling the gate of each channel to ground or +5V
