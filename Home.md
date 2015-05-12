@@ -1,5 +1,6 @@
 # Welcome to LED Control Wiki
-![Banner](https://raw.githubusercontent.com/fennel-labs/LED-control/master/wiki/banner.png =500x)
+<img src="https://raw.githubusercontent.com/fennel-labs/LED-control/master/wiki/banner.png" style="width: 600px" alt="Banner"/>
+
 ## About this project
 This project was developed after I had to find out that controlling my RGB ambient light with the normal infrared remote control was complicated and not reliable. Within approximately 5 months I was able to control my LEDs with a Bluetooth-enabled Android Device running a self programmed app. On the hardware side an Arduino is receiving the commands and controlling three PWM signals.
 
