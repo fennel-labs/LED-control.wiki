@@ -13,11 +13,11 @@ You need a few things to get started:
 * RGB-LED-Stripes with common anode (one common '+' and a seperate '-/GND' for each color) (you can also use stripes with **common cathodes**, but the showed circuit diagramm **will not work**)
 * External Power Supply (to power Arduino and LEDs)
 * USART capable bluetooth module (for example HC-06, available on ebay for < 10$)
-* 3x 220 Ohm resistors
-* 3x 10 kOhm resistors
+* 3x 220 Ohm resistors (gate current limiter)
+* 3x 10 kOhm resistors (gate pull-down)
 * 3x N-Channel Power-MOSFETs (enhancement mode) (for example IRF1404)
 
-optional
+optional voltage divider
 * 1x 4,7 kOhm resistor
 * 1x 10 kOhm resistor
 
