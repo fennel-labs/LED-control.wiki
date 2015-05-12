@@ -1,5 +1,5 @@
 # Welcome to LED Control Wiki
-// LED Control logo
+![Banner](https://raw.githubusercontent.com/fennel-labs/LED-control/master/wiki/banner.png =500x)
 ## About this project
 This project was developed after I had to find out that controlling my RGB ambient light with the normal infrared remote control was complicated and not reliable. Within approximately 5 months I was able to control my LEDs with a Bluetooth-enabled Android Device running a self programmed app. On the hardware side an Arduino is receiving the commands and controlling three PWM signals.
 
@@ -12,7 +12,8 @@ You need a few things to get started:
 * RGB-LED-Stripes with common anode (one common '+' and a seperate '-/GND' for each color) (you can also use stripes with **common cathodes**, but the showed circuit diagramm **will not work**)
 * External Power Supply (to power Arduino and LEDs)
 * USART capable bluetooth module (for example HC-06, available on ebay for < 10$)
-* 3x 220 Ohm resistor (470 will also work)
+* 3x 220 Ohm resistors
+* 3x 10 kOhm resistors
 * 3x N-Channel Power-MOSFETs (enhancement mode) (for example IRF1404)
 
 optional
@@ -38,6 +39,6 @@ You're almost done. Now you need to install the software and select the target d
 3. Start a new bluetooth device discovery _(Android -> Settings -> Bluetooth -> Add)_
 4. Start the LED Control app and select your receiver _(LED Control -> Connection Settings -> your device)_
 
-// screenshot LED Control
+
 
 ## Troubleshooting
