@@ -31,7 +31,7 @@ Connect the Arduino and the others parts as showed below. Be sure that you do no
 
 **Note:** For permanent installations you should consider soldering your circuit on a Arduino Proto Shield (bought or home made). I personally soldered everything on a stripboard and put the whole thing in a small case. 
 
-**Note:** You don't need the connection from RX on Arduino to TX of the bluetooth module, because currently nothing will be send back to the android device. Just remove the connection from pin 3 (Arduino) to TX (bluetooth module) and the voltage divider. It may be possible that a bidirectional communication will be used in future releases.
+**Note:** You don't need the connection from TX (pin 3) on Arduino to RX of the bluetooth module, because currently nothing will be send back to the Android device. Just remove the connection from pin 3 (Arduino) to RX (bluetooth module) and the voltage divider. It may be possible that a bidirectional communication will be used in future releases.
 
 ## Installing the software
 You're almost done. Now you need to install the software and select the target device.
