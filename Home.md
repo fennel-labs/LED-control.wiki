@@ -2,9 +2,9 @@
 ![Banner](https://raw.githubusercontent.com/fennel-labs/LED-control/master/wiki/banner.png)
 
 ## About this project
-This project was developed after I had to find out that controlling my RGB ambient light with the normal infrared remote control was complicated and not reliable. Within approximately 5 months I was able to control my LEDs with a Bluetooth-enabled Android Device running a self programmed app. On the hardware side an Arduino is receiving the commands and controlling three PWM signals.
+This project was developed after I had to find out that controlling my RGB ambient light with the normal infrared remote control was complicated and not reliable. Within a few months I build this solution that enabled controlling my LEDs with a Bluetooth-enabled Android Device running a self programmed app. On the hardware side an Arduino is receiving the commands and controlling three PWM signals.
 
-The app is available at Google Play for free (but closed source), the Arduino sketch is released under Apache License. The [used protocol](https://github.com/fennel-labs/LED-control/wiki/protocol) is also documented in this wiki and open for usage by others.
+The [app is available at Google Play](https://play.google.com/store/apps/details?id=com.fennel.ledcontrol) for free (but closed source), the Arduino sketch is released under [Apache License](https://github.com/fennel-labs/LED-control/blob/master/LICENSE). The [used protocol](https://github.com/fennel-labs/LED-control/wiki/protocol) is also documented in this wiki and open for usage by others.
 
 ## Requirements
 You need a few things to get started:
@@ -25,12 +25,13 @@ optional voltage divider
 Connect the Arduino and the others parts as showed below. Be sure that you do not change the RX pin with the TX pin of the bluetooth module. In General: RX of the bluetooth module has to be connected to TX of Arduino and vice versa.
 
 ![Wiring](https://raw.githubusercontent.com/fennel-labs/LED-control/master/wiki/Wiring.png)
+[Associated Fritzing File](https://github.com/fennel-labs/LED-control/blob/master/Wiring%20Diagram.fzz)
 
-**Caution:** The HC-06 bluetooth module I bought works with 3,3V. You can power it with 5V because there is a built-in voltage regulator (make sure that yours has also one or power it with 3,3V), but **RX and TX are not 5V tolerant**. To avoid permanent damage the Arduino output-voltage is reduced to 3,3V by a voltage divider (therefore the 4k7 and 10k resistors). On the other hand a special step-up circuit is not necessary because the Arduino recognizes 3,3V as HIGH-Level 
+**Caution:** The HC-06 bluetooth module I bought works with 3,3V. You can power it with 5V because there is a built-in voltage regulator (make sure that yours has also one or power it with 3,3V), but **RX and TX are not 5V tolerant**. To avoid permanent damage the Arduino output-voltage is reduced to 3,3V by a voltage divider (therefore the 4k7 and 10k resistors). On the other hand a special step-up circuit is not necessary because the Arduino recognizes 3,3V of the bluetooth module as HIGH-Level. 
 
 **Note:** For permanent installations you should consider soldering your circuit on a Arduino Proto Shield (bought or home made). I personally soldered everything on a stripboard and put the whole thing in a small case. 
 
-**Note:** You don't need the connection to TX of the bluetooth module, because currently nothing will be send back to the android device. Just remove the connection from pin 3 (Arduino) to TX (bluetooth module) and the voltage divider. It may be possible that a bidirectional communication will be used in future releases.
+**Note:** You don't need the connection from RX on Arduino to TX of the bluetooth module, because currently nothing will be send back to the android device. Just remove the connection from pin 3 (Arduino) to TX (bluetooth module) and the voltage divider. It may be possible that a bidirectional communication will be used in future releases.
 
 ## Installing the software
 You're almost done. Now you need to install the software and select the target device.
