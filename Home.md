@@ -6,6 +6,8 @@ This project was developed after I had to find out that controlling my RGB ambie
 
 The [app is available at Google Play](https://play.google.com/store/apps/details?id=com.fennel.ledcontrol) for free (but closed source), the Arduino sketch is released under [Apache License](https://github.com/fennel-labs/LED-control/blob/master/LICENSE). The [used protocol](https://github.com/fennel-labs/LED-control/wiki/protocol) is also documented in this wiki and open for usage by others.
 
+If you like this project I would be pleased with recommendations or a good rating at Google Play. Let me also know when you find some bugs.
+
 ## Requirements
 You need a few things to get started:
 * Arduino Uno
